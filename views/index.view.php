@@ -1,0 +1,19 @@
+<?php require("partials/head.php") ?>
+
+<!-- 1. TOP NAVIGATION -->
+<?php require("partials/nav.php") ?>
+
+<!-- 2. PAGE HEADER -->
+<?php require("partials/header.php") ?>
+
+<!-- 3. MAIN CONTENT -->
+<main>
+    <div class="container">
+        <!-- Put your page content here. The dashed box is only a placeholder. -->
+        <div class="placeholder">
+            This is the Home Page
+        </div>
+    </div>
+</main>
+
+<?php require("partials/foot.php") ?>
