@@ -1,15 +1,14 @@
 <?php
 
-    require "./functions.php";
-
-    require "./router.php";
+require "./functions.php";
 
 
-    $routes = require ("./routes.php");
 
-    $uri = parse_url($_SERVER["REQUEST_URI"])['path'];
+require "./Database.php";
 
-    route_($uri, $routes);
-    
+dd(submit_order(2, 1, 10));
 
-?>
+require "./router.php";
+
+
+

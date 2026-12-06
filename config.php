@@ -1,10 +1,7 @@
 <?php
-
-    return [
-        "host" => "localhost",
-        "dbname" => "onlinedb",
-        "port" => 3306,
-        "charset" => "utf8"
-    ]
-
-?>
+return [
+    "host" => "localhost",
+    "dbname" => "onlinedb",
+    "port" => 3306,
+    "charset" => "utf8"
+];

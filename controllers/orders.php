@@ -1,8 +1,5 @@
 <?php
 
+$heading = "Orders";
 
-    $heading = "Orders";
-
-
-    require "./views/orders.view.php";
-?>
+require "./views/orders.view.php";

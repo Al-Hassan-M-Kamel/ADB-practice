@@ -10,7 +10,14 @@
     <div class="container">
         <!-- Put your page content here. The dashed box is only a placeholder. -->
         <div class="placeholder">
-            This the products page.
+            <ul>
+                <?php /** @var array $products */?>
+                <?php foreach($products as $product):?>
+                    <li><?php echo $product['prod_id'] . "=>" . $product['prod_name'] . "=>" . $product['prod_price'] . "=>" . $product['prod_stock']?></li>
+                <?php endforeach ;?>
+                
+
+            </ul>
 
         </div>
     </div>

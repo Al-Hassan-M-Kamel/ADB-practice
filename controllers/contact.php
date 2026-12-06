@@ -1,8 +1,7 @@
 <?php
 
-    
-    $heading = "Contact US";
+
+$heading = "Contact US";
 
 
-    require "./views/contact.view.php";
-?>
+require "./views/contact.view.php";

@@ -1,9 +1,11 @@
 <?php
 
-    require "./models/Product.php";
-    
-    $heading = "Products";
+require "./models/Product.php";
 
+$heading = "Products";
 
-    require "./views/products.view.php";
-?>
+$p = new Product();
+
+$products = $p->query();
+
+require "./views/products.view.php";
